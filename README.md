@@ -1,5 +1,5 @@
 <!-- 动态打字效果 -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=83B2F7&width=435&lines=Wind;%E5%8D%B3%E4%BD%BF%E5%9D%A0%E8%90%BD%E4%B9%9F%E6%97%A0%E5%A6%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=500&color=36CAF7&width=435&lines=Find+me%2C;find+me+where+the+river+ends)](https://git.io/typing-svg)
 
 ## 🌱 关于我
 > 好奇之心，改变之力  
