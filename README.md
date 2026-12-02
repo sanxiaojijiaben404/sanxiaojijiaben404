@@ -2,7 +2,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=500&color=36CAF7&width=435&lines=Find+me%2C;find+me+where+the+river+ends)](https://git.io/typing-svg)
 
 ## 🌱 关于我
-> 好奇之心，改变之力  
+> 好奇之心，改变之力~  
 
 *🎨 绘画 · 📚 阅读 · 🎵 音乐 · 🧶 手工 · 📷 摄影 · 💻 编程*
 
